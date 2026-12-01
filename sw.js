@@ -2,7 +2,7 @@
 // falling back to the cache when there is no internet.
 
 // Each app on the same GitHub Pages site needs its own cache prefix.
-const PREFIX = 'taeri-english-';
+const PREFIX = 'jia-english-';
 const CACHE = PREFIX + 'v3';
 const CORE = [
   './',
